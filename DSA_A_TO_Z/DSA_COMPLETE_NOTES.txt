@@ -1,0 +1,343 @@
+==============================
+DSA A TO Z COMPLETE NOTES
+==============================
+
+##################################################
+1. ARRAYS
+##################################################
+
+What is Array?
+Array stores multiple values in a single variable.
+
+Indexing:
+Index starts from 0.
+
+Traversal:
+Visiting all elements one by one.
+
+Time Complexity:
+O(n) → single loop
+O(n²) → nested loop
+
+Important Problems:
+- Find max number
+- Find min number
+- Reverse array
+- Find duplicates
+- Move zeroes
+- Missing number
+- Two Sum
+- Best Time to Buy Stock
+
+Pattern:
+Traversal
+Prefix Sum
+HashMap
+Two Pointers
+
+--------------------------------------------
+
+##################################################
+2. STRINGS
+##################################################
+
+What is String?
+Collection of characters.
+
+Important Concepts:
+- Reverse string
+- Palindrome
+- Frequency count
+- Substring
+- Anagram
+
+Important Problems:
+- Reverse string
+- Valid palindrome
+- Longest substring
+- Group anagrams
+
+Pattern:
+Two pointers
+Sliding window
+HashMap
+
+--------------------------------------------
+
+##################################################
+3. HASHMAP
+##################################################
+
+What is HashMap?
+Stores key-value pairs.
+
+Why use HashMap?
+Fast lookup.
+
+Complexity:
+Search → O(1)
+
+Important Problems:
+- Two Sum
+- Majority Element
+- Frequency count
+- First unique character
+
+Pattern:
+Counting
+Lookup
+Caching
+
+--------------------------------------------
+
+##################################################
+4. SLIDING WINDOW
+##################################################
+
+What is Sliding Window?
+Technique for subarray/substring problems.
+
+Types:
+- Fixed window
+- Variable window
+
+Important Problems:
+- Maximum sum subarray
+- Longest substring without repeating
+- Minimum window substring
+
+Pattern:
+Expand window
+Shrink window
+
+--------------------------------------------
+
+##################################################
+5. TWO POINTERS
+##################################################
+
+What is Two Pointer?
+Using left and right pointers.
+
+Important Problems:
+- Reverse array
+- Sorted Two Sum
+- Container With Most Water
+- Remove duplicates
+
+Pattern:
+Left pointer
+Right pointer
+
+--------------------------------------------
+
+##################################################
+6. STACK
+##################################################
+
+What is Stack?
+LIFO → Last In First Out.
+
+Operations:
+- push
+- pop
+- peek
+
+Important Problems:
+- Valid Parentheses
+- Next Greater Element
+
+--------------------------------------------
+
+##################################################
+7. QUEUE
+##################################################
+
+What is Queue?
+FIFO → First In First Out.
+
+Operations:
+- enqueue
+- dequeue
+
+Important Problems:
+- Sliding Window Maximum
+- BFS traversal
+
+--------------------------------------------
+
+##################################################
+8. RECURSION
+##################################################
+
+What is Recursion?
+Function calling itself.
+
+Important Concepts:
+- Base condition
+- Recursive call
+
+Important Problems:
+- Factorial
+- Fibonacci
+- Power calculation
+
+--------------------------------------------
+
+##################################################
+9. LINKED LIST
+##################################################
+
+What is Linked List?
+Nodes connected using pointers.
+
+Important Problems:
+- Reverse linked list
+- Detect cycle
+- Find middle node
+
+--------------------------------------------
+
+##################################################
+10. TREES
+##################################################
+
+What is Tree?
+Hierarchical data structure.
+
+Important Traversals:
+- Inorder
+- Preorder
+- Postorder
+- Level order
+
+Important Problems:
+- Maximum depth
+- BFS traversal
+
+--------------------------------------------
+
+##################################################
+11. BINARY SEARCH
+##################################################
+
+What is Binary Search?
+Searching in sorted array.
+
+Complexity:
+O(log n)
+
+Important Problems:
+- Binary search
+- Search insert position
+
+Pattern:
+Middle element checking
+
+--------------------------------------------
+
+##################################################
+12. SORTING
+##################################################
+
+Types:
+- Bubble sort
+- Selection sort
+- Insertion sort
+- Merge sort
+- Quick sort
+
+Complexity:
+Bubble sort → O(n²)
+Merge sort → O(n log n)
+
+--------------------------------------------
+
+##################################################
+13. DYNAMIC PROGRAMMING
+##################################################
+
+What is DP?
+Optimization using previous results.
+
+Concepts:
+- Memoization
+- Tabulation
+
+Important Problems:
+- Climbing stairs
+- House robber
+- Coin change
+
+--------------------------------------------
+
+##################################################
+14. HEAP
+##################################################
+
+What is Heap?
+Special tree structure.
+
+Types:
+- Min Heap
+- Max Heap
+
+Important Problems:
+- Top K Frequent
+- Kth Largest Element
+
+--------------------------------------------
+
+##################################################
+15. GRAPHS
+##################################################
+
+What is Graph?
+Collection of nodes and edges.
+
+Traversal:
+- BFS
+- DFS
+
+Important Problems:
+- Number of Islands
+- Clone Graph
+
+--------------------------------------------
+
+##################################################
+IMPORTANT COMPLEXITIES
+##################################################
+
+O(1) → Constant
+O(log n) → Binary Search
+O(n) → Single loop
+O(n log n) → Efficient sorting
+O(n²) → Nested loops
+
+--------------------------------------------
+
+##################################################
+MOST IMPORTANT INTERVIEW PATTERNS
+##################################################
+
+1. Traversal
+2. HashMap
+3. Sliding Window
+4. Two Pointers
+5. DFS/BFS
+6. Recursion
+7. Dynamic Programming
+
+--------------------------------------------
+
+##################################################
+FINAL GOAL
+##################################################
+
+Purpose of DSA:
+- Improve problem solving
+- Improve coding logic
+- Crack interviews
+- Write optimized code
+- Think like software engineer
